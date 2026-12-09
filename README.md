@@ -11,4 +11,5 @@ version to download.
 shows and steers WuxAuto on the PCs in your home Wi-Fi - the state, the log, Start / Stop / Pause - and notifies you of
 the war and the FFA with the phone locked. Switch it on in WuxAuto (Settings, Companion (phone)), press Pair a phone
 and type the code into the app. It updates itself like WuxAuto does. (`WuxAuto-android.apk` is the pilot for phones and
-emulators, not the companion.)
+emulators, not the companion.) Away from home: install [Tailscale](https://tailscale.com) on the PC and the phone (the
+same account) and add the PC in the companion under Add PC, Add by address, with its Tailscale name.
